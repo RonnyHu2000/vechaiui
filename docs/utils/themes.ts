@@ -1,6 +1,5 @@
-// @ts-ignore
-import colors from "tailwindcss/colors";
-import { ColorScheme } from "@vechaiui/react";
+import { ColorScheme, colors } from "@vechaiui/react";
+
 // light theme
 export const light: ColorScheme = {
   id: "light",
